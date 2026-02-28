@@ -80,13 +80,13 @@ Sine (in radians): -0.13235175009777303
 2. Clone the repository:
 
 
-git clone <your-repository-link>
+git clone <https://github.com/ashishb24cs1024/tutedude_assignment_3>
 
 
 3. Navigate to the project directory:
 
 
-cd <repository-name>
+cd <tutedude_assignment_3>
 
 
 4. Run the scripts:
